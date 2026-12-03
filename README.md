@@ -41,6 +41,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0066-plus-one) |
 | [0523-continuous-subarray-sum](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0628-maximum-product-of-three-numbers) |
@@ -372,6 +373,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0029-divide-two-integers) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/3882-minimum-xor-path-in-a-grid) |

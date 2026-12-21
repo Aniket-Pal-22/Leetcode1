@@ -8,6 +8,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/0678-valid-parenthesis-string) |
 | [1406-stone-game-iii](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -307,6 +308,7 @@
 | [1927-sum-game](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Aniket-Pal-22/Leetcode1/tree/master/2301-match-substring-after-replacement) |
